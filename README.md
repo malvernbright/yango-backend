@@ -6,7 +6,7 @@ A probar nuestra api en postman o insomnia.
 http://127.0.0.1:8000/api/login
 
 {
-    "email" : "jesusvld@gmail.com",
+    "email" : "yourmail@catmail.com",
     "password" : "doko2021"
 }
 
